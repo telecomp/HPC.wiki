@@ -32,3 +32,48 @@ In the simplest sense, parallel computing is the simultaneous use of multiple co
 <p align="center">
 <img src="https://computing.llnl.gov/tutorials/parallel_comp/images/top500Apps.gif">
 </p>
+
+# Terminology
+* **What is thread?** Thread is the smallest unit of execution that can be performed in an operating system. It is not itself a program but runs within a program. In other words, threads are not independent of one other. Each thread shares code section, data section, etc. with other threads. They are also known as lightweight processes.
+
+* **What is multithreading?** Multithreading, on the other hand, is the ability of a CPU to manage the use of operating system by executing multiple threads concurrently. The main idea of multithreading is to achieve parallelism by dividing a process into multiple threads.
+<p align="center">
+<img src="https://www.tutorialspoint.com/concurrency_in_python/images/multiprocessing_one.jpg">
+</p>
+
+* **What is process?** A process is defined as an entity, which represents the basic unit of work to be implemented in the system. To put it in simple terms, we write our computer programs in a text file and when we execute this program, it becomes a process that performs all the tasks mentioned in the program. During the process life cycle, it passes through different stages – Start, Ready, Running, Waiting and Terminating. A process can have only one thread, called primary thread, or multiple threads having their own set of registers, program counter and stack.
+<p align="center">
+<img src="https://www.tutorialspoint.com/concurrency_in_python/images/multiprocessing.jpg">
+</p>
+
+* **What is multiprocessing?** Multiprocessing is the use of two or more CPUs units within a single computer system. Our primary goal is to get the full potential from our hardware. To achieve this, we need to utilize full number of CPU cores available in our computer system. Multiprocessing is the best approach to do so.
+<p align="center">
+<img src="https://www.tutorialspoint.com/concurrency_in_python/images/multiprocessing_two.jpg">
+</p>
+
+* **What is parallel Processing?** Parallel Processing is the processing of two or more events at the same time. It is a challenging task for the professionals to create concurrent applications and get the most out of computer hardware.
+
+## **Understanding of the processors for implementation**
+We know about concurrency, parallelism and the difference between them but what about the system on which it is to be implemented. It is very necessary to have the understanding of the system, on which we are going to implement, because it gives us the benefit to take informed decision while designing the software. We have the following two kinds of processors:
+* **Single-core processors:**
+Single-core processors are capable of executing one thread at any given time. These processors use context switching to store all the necessary information for a thread at a specific time and then restoring the information later. The context switching mechanism helps us make progress on a number of threads within a given second and it looks as if the system is working on multiple things.
+
+Single-core processors come with many advantages. These processors require less power and there is no complex communication protocol between multiple cores. On the other hand, the speed of single-core processors is limited and it is not suitable for larger applications.
+* **Multi-core processors:**
+Multi-core processors have multiple independent processing units also called cores.
+
+Such processors do not need context switching mechanism as each core contains everything it needs to execute a sequence of stored instructions.
+
+## **Fetch-Decode-Execute Cycle**
+The cores of multi-core processors follow a cycle for executing. This cycle is called the Fetch-Decode-Execute cycle. It involves the following steps:
+
+* **Fetch:**
+This is the first step of cycle, which involves the fetching of instructions from the program memory.
+
+* **Decode:**
+Recently fetched instructions would be converted to a series of signals that will trigger other parts of the CPU.
+
+* **Execute:**
+It is the final step in which the fetched and the decoded instructions would be executed. The result of execution will be stored in a CPU register.
+
+One advantage over here is that the execution in multi-core processors are faster than that of single-core processors. It is suitable for larger applications. On the other hand, complex communication protocol between multiple cores is an issue. Multiple cores require more power than single-core processors.
