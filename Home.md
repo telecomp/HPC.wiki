@@ -6,3 +6,8 @@ It is better that the reader have basic knowledge about system hardware, operati
 
 Headlines:
 * Introduction
+* Concurrency
+* Parallelism
+* Concurrency vs. Parallelism
+* Python for HPC
+
