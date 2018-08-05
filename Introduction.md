@@ -53,6 +53,18 @@ In the simplest sense, parallel computing is the simultaneous use of multiple co
 
 * **What is parallel Processing?** Parallel Processing is the processing of two or more events at the same time. It is a challenging task for the professionals to create concurrent applications and get the most out of computer hardware.
 
+# Parallel Algortithms
+A parallel algorithm can be executed simultaneously on many different processing devices and then combined together to get the correct result. Parallel algorithms are highly useful in processing huge volumes of data in quick time. This Section provides an introduction to the design and analysis of parallel algorithms. In addition, it explains the models followed in parallel algorithms, their structures, and implementation.
+
+# What is an Algorithm?
+An algorithm is a sequence of steps that take inputs from the user and after some computation, produces an output. A parallel algorithm is an algorithm that can execute several instructions simultaneously on different processing devices and then combine all the individual outputs to produce the final result.
+
+Depending on the architecture of computers, we have two types of algorithms:
+* **Sequential Algorithm:** An algorithm in which some consecutive steps of instructions are executed in a chronological order to solve a problem.
+* **Parallel Algorithm:** The problem is divided into sub-problems and are executed in parallel to get individual outputs. Later on, these individual outputs are combined together to get the final desired output.
+
+**Note:** It is not easy to divide a large problem into sub-problems. Sub-problems may have data dependency among them. Therefore, the processors have to communicate with each other to solve the problem.
+
 ## **Understanding of the processors for implementation**
 We know about concurrency, parallelism and the difference between them but what about the system on which it is to be implemented. It is very necessary to have the understanding of the system, on which we are going to implement, because it gives us the benefit to take informed decision while designing the software. We have the following two kinds of processors:
 * **Single-core processors:**
