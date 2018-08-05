@@ -6,6 +6,9 @@ It is better that the reader have basic knowledge about system hardware, operati
 
 Headlines:
 * Introduction
+* Architecture
+* Complexity
+* Configuration
 * Concurrency
 * Parallelism
 * Concurrency vs. Parallelism
