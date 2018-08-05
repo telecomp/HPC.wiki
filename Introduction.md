@@ -65,6 +65,16 @@ Depending on the architecture of computers, we have two types of algorithms:
 
 **Note:** It is not easy to divide a large problem into sub-problems. Sub-problems may have data dependency among them. Therefore, the processors have to communicate with each other to solve the problem.
 
+# - Model of Parallel Algorithms
+The model of a parallel algorithm is developed by considering a strategy for dividing the data and processing method 
+and applying a suitable strategy to reduce interactions.
+
+## 1. Data Parallel
+In data parallel model, tasks are assigned to processes and each task performs similar types of operations on different data. **Data parallelism** is a consequence of single operation that is being applied on multiple data items. Here are two famous algorithms:
+
+## 2. Process Parallel
+In process parallel model, tasks assigned to processes and each task performs different types of operations on same data. **Data parallelism** is a consequence of multiple operations that is being applied on single data item.
+
 ## **Understanding of the processors for implementation**
 We know about concurrency, parallelism and the difference between them but what about the system on which it is to be implemented. It is very necessary to have the understanding of the system, on which we are going to implement, because it gives us the benefit to take informed decision while designing the software. We have the following two kinds of processors:
 * **Single-core processors:**
