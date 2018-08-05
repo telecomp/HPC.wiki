@@ -13,4 +13,6 @@ Headlines:
 * Parallelism
 * Concurrency vs. Parallelism
 * Python for HPC
+* Threading
+* Multiprocessing
 
