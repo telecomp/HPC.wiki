@@ -103,7 +103,7 @@ Forkserver mechanism is only available on those selected **UNIX** platforms that
 # Daemon
 In multitasking computer operating systems, a daemon (/ˈdiːmən/ or /ˈdeɪmən/) is a computer program that runs as a background process, rather than being under the direct control of an interactive user. Traditionally, the process names of a daemon end with the letter d, for clarification that the process is, in fact, a daemon, and for differentiation between a daemon and a normal computer program. For example, syslogd is the daemon that implements the system logging facility, and sshd is a daemon that serves incoming SSH connections.
 
-In a Unix environment, the parent process of a daemon is often, but not always, the init process. A daemon is usually either created by a process forking a child process and then immediately exiting, thus causing init to adopt the child process, or by the init process directly launching the daemon. In addition, a daemon launched by forking and exiting typically must perform other operations, such as dissociating the process fr om any controlling terminal (tty). Such procedures are often implemented in various convenience routines such as daemon(3) in Unix.
+In a Unix environment, the parent process of a daemon is often, but not always, the init process. A daemon is usually either created by a process forking a child process and then immediately exiting, thus causing init to adopt the child process, or by the init process directly launching the daemon. In addition, a daemon launched by forking and exiting typically must perform other operations, such as dissociating the process from any controlling terminal (tty). Such procedures are often implemented in various convenience routines such as daemon(3) in Unix.
 
 Systems often start daemons at boot time which will respond to network requests, hardware activity, or other programs by performing some task. Daemons such as cron may also perform defined tasks at scheduled times. 
 
@@ -111,3 +111,72 @@ Systems often start daemons at boot time which will respond to network requests,
 Python multiprocessing module allows us to have daemon processes through its daemonic option. Daemon processes or the processes that are running in the background follow similar concept as the daemon threads. To execute the process in the background, we need to set the daemonic flag to true. The daemon process will continue to run as long as the main process is executing and it will terminate after finishing its execution or when the main program would be killed.
 
 **Example:**
+```python
+import multiprocessing
+import time
+
+def daemonProcess():
+    for i in range (20):
+        print("Daemon process")
+        time.sleep(1)
+        
+if __name__ == '__main__':
+    daemonProcess = multiprocessing.Process(target = daemonProcess)
+    daemonProcess.daemon = True
+    for i in range (5):
+        print("Non daemon process")
+        time.sleep(1)
+    daemonProcess.start()
+```
+
+## Terminating processes in Python
+We can kill or terminate a process immediately by using the terminate() method. We will use this method to terminate the child process, which has been created with the help of function, immediately before completing its execution.
+
+# Terminating processes in Python
+We can kill or terminate a process immediately by using the terminate() method. We will use this method to terminate the child process, which has been created with the help of function, immediately before completing its execution.
+
+**Example:**
+```python
+import multiprocessing
+import time
+def Child_process():
+   print ('Starting function')
+   time.sleep(5)
+   print ('Finished function')
+P = multiprocessing.Process(target = Child_process)
+P.start()
+time.sleep(2)
+print("Terminating Child Process")
+P.terminate()
+print("Child Process successfully terminated")
+```
+Output:
+```
+Starting function
+Terminating Child Process
+Child Process successfully terminated
+```
+The output shows that the program terminates before complete execution of child process that has been created with the help of the Child_process() function. This implies that the child process has been terminated successfully.
+
+## Identifying the current process in Python
+Every process in the operating system is having process identity known as PID. In Python, we can find out the PID of current process with the help of the following command:
+
+**Example:**
+The following example of Python script helps find out the PID of main process as well as PID of child process:
+```python
+import multiprocessing
+import time
+def Child_process():
+   print("PID of Child Process is: {}".format(multiprocessing.current_process().pid))
+print("PID of Main process is: {}".format(multiprocessing.current_process().pid))
+P = multiprocessing.Process(target=Child_process)
+P.start()
+P.join()
+```
+Output:
+```
+PID of Main process is: 26138
+PID of Child Process is: 26173
+```
+
+## Using a process in subclass
