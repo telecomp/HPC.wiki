@@ -28,6 +28,9 @@ The following three methods can be used to start a process in Python within the 
 * Spawn
 * Forkserver
 
+# Fork
+In computing, particularly in the context of the Unix operating system and its workalikes, fork is an operation whereby a process creates a copy of itself. It is usually a system call, implemented in the kernel. Fork is the primary (and historically, only) method of process creation on Unix-like operating systems.
+
 ## Creating a process with Fork
 Fork command is a standard command found in **UNIX**. It is used to create new processes called child processes. This child process runs concurrently with the process called the parent process. These child processes are also identical to their parent processes and inherit all of the resources available to the parent. The following system calls are used while creating a process with Fork:
 * **fork():** It is a system call generally implemented in kernel. It is used to create a copy of the process.
@@ -35,3 +38,76 @@ Fork command is a standard command found in **UNIX**. It is used to create new p
 
 **Example:**
 The following Python script example will help you understabd how to create a new child process and get the PIDs of child and parent processes:
+```python
+import os
+
+def child():
+   n = os.fork()
+   
+   if n > 0:
+      print("PID of Parent process is : ", os.getpid())
+
+   else:
+      print("PID of Child process is : ", os.getpid())
+
+child()
+```
+Output:
+```
+PID of Parent process is : 25989
+PID of Child process is : 25990
+```
+
+## Creating a process with Spawn
+Spawn means to start something new. Hence, spawning a process means the creation of a new process by a parent process. The parent process continues its execution asynchronously or waits until the child process ends its execution. Follow these steps for spawning a process:
+* Importing multiprocessing module.
+* Creating the object process.
+* Starting the process activity by calling start() method.
+* Waiting until the process has finished its work and exit by calling join() method.
+
+**Example:**
+The following example of Python script helps in spawning three processes:
+```python
+import multiprocessing
+
+def spawn_process(i):
+    print ('This is process: %s' %i)
+    return
+
+if __name__ == '__main__':
+    Process_jobs = []
+    for i in range(3):
+        p = multiprocessing.Process(target = spawn_process(i), args = (i,))
+        print(p)
+        Process_jobs.append(p)
+    p.start()
+    p.join()
+```
+Output:
+```
+This is process: 0
+<Process(Process-136, initial)>
+This is process: 1
+<Process(Process-137, initial)>
+This is process: 2
+<Process(Process-138, initial)>
+```
+
+## Creating a process with Forkserver
+Forkserver mechanism is only available on those selected **UNIX** platforms that support passing the file descriptors over Unix Pipes. Consider the following points to understand the working of Forkserver mechanism:
+* A server is instantiated on using Forkserver mechanism for starting new process.
+* The server then receives the command and handles all the requests for creating new processes.
+* For creating a new process, our python program will send a request to Forkserver and it will create a process for us.
+* At last, we can use this new created process in our programs.
+
+# Daemon
+In multitasking computer operating systems, a daemon (/ˈdiːmən/ or /ˈdeɪmən/) is a computer program that runs as a background process, rather than being under the direct control of an interactive user. Traditionally, the process names of a daemon end with the letter d, for clarification that the process is, in fact, a daemon, and for differentiation between a daemon and a normal computer program. For example, syslogd is the daemon that implements the system logging facility, and sshd is a daemon that serves incoming SSH connections.
+
+In a Unix environment, the parent process of a daemon is often, but not always, the init process. A daemon is usually either created by a process forking a child process and then immediately exiting, thus causing init to adopt the child process, or by the init process directly launching the daemon. In addition, a daemon launched by forking and exiting typically must perform other operations, such as dissociating the process fr om any controlling terminal (tty). Such procedures are often implemented in various convenience routines such as daemon(3) in Unix.
+
+Systems often start daemons at boot time which will respond to network requests, hardware activity, or other programs by performing some task. Daemons such as cron may also perform defined tasks at scheduled times. 
+
+### Daemon processes in Python
+Python multiprocessing module allows us to have daemon processes through its daemonic option. Daemon processes or the processes that are running in the background follow similar concept as the daemon threads. To execute the process in the background, we need to set the daemonic flag to true. The daemon process will continue to run as long as the main process is executing and it will terminate after finishing its execution or when the main program would be killed.
+
+**Example:**
