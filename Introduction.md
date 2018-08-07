@@ -14,10 +14,10 @@ In computing, a process is an instance of a computer program that is being execu
 <img src="https://www.tutorialspoint.com/concurrency_in_python/images/multiprocessing.jpg">
 </p>
 
-* **Multitasking:** Multitasking is a method to allow multiple processes to share processors (CPUs) and other system resources. Each CPU (core) executes a single task at a time. However, multitasking allows each processor to switch between tasks that are being executed without having to wait for each task to finish. Depending on the operating system implementation, switches could be performed when tasks perform input/output operations, when a task indicates that it can be switched, or on hardware interrupts.
-
 * **Multiprocessing:**
 Multiprocessing is the use of two or more central processing units (CPUs) within a single computer system. The term also refers to the ability of a system to support more than one processor or the ability to allocate tasks between them. There are many variations on this basic theme, and the definition of multiprocessing can vary with context, mostly as a function of how CPUs are defined (multiple cores on one die, multiple dies in one package, multiple packages in one system unit, etc.).
+
+* **Multitasking:** Multitasking is a method to allow multiple processes to share processors (CPUs) and other system resources. Each CPU (core) executes a single task at a time. However, multitasking allows each processor to switch between tasks that are being executed without having to wait for each task to finish. Depending on the operating system implementation, switches could be performed when tasks perform input/output operations, when a task indicates that it can be switched, or on hardware interrupts.
 
 # Serial Computing
 Traditionally, software has been written for serial computation:
@@ -57,12 +57,12 @@ In the simplest sense, parallel computing is the simultaneous use of multiple co
 <img src="https://computing.llnl.gov/tutorials/parallel_comp/images/top500Apps.gif">
 </p>
 
-# **Algorithm**
+# **Algorithms**
 An algorithm is a sequence of steps that take inputs from the user and after some computation, produces an output. Depending on the architecture of computers, we have two types of algorithms:
 
-* **Sequential Algorithm:** An algorithm in which some consecutive steps of instructions are executed in a chronological order to solve a problem.
+1. **Sequential Algorithm:** An algorithm in which some consecutive steps of instructions are executed in a chronological order to solve a problem.
 
-* **Parallel Algorithm:** The problem is divided into sub-problems and are executed in parallel to get individual outputs. Later on, these individual outputs are combined together to get the final desired output.
+2. **Parallel Algorithm:** The problem is divided into sub-problems and are executed in parallel to get individual outputs. Later on, these individual outputs are combined together to get the final desired output.
 
 **Note:** It is not easy to divide a large problem into sub-problems. Sub-problems may have data dependency among them. Therefore, the processors have to communicate with each other to solve the problem.
 
@@ -77,7 +77,7 @@ and applying a suitable strategy to reduce interactions. Here are two famous mod
 
 2. **Process Parallel:** In process parallel model, tasks assigned to processes and each task performs different types of operations on same data. **Data parallelism** is a consequence of multiple operations that is being applied on single data item.
 
-# **Processor**
+# **Processors**
 In computing, a processor or processing unit is an electronic circuit which performs operations on some external data source, usually memory or some other data stream. The term is frequently used to refer to the central processor (central processing unit) in a system, but typical computer systems (especially **SoCs**) combine a number of specialised "processors". There are several different processors. We use two Kind of processors many more:
 
 1. **CPU:** A central processing unit (CPU) is the electronic circuitry within a computer that carries out the instructions of a computer program by performing the basic arithmetic, logical, control and input/output (I/O) operations specified by the instructions. The computer industry has used the term "central processing unit" at least since the early 1960s.[1] Traditionally, the term "CPU" refers to a processor, more specifically to its processing unit and control unit (CU), distinguishing these core elements of a computer from external components such as main memory and I/O circuitry.
