@@ -1,4 +1,4 @@
-* [Home](https://github.com/telecomp/HPC/wiki)  
+- **[Home](https://github.com/telecomp/HPC/wiki)**
 - [Introduction](https://github.com/telecomp/HPC/wiki/Introduction)  
 - [Architecture](https://github.com/telecomp/HPC/wiki/Architecture)  
 - [Complexity](https://github.com/telecomp/HPC/wiki/Complexity)  
