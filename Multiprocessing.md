@@ -1,3 +1,5 @@
+[Previous Page](https://github.com/telecomp/HPC/wiki/Threading "Threading")
+
 In this section, we will focus more on the comparison between multiprocessing and multithreading.
 
 **Multiprocessing:**
