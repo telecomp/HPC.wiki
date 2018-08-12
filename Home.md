@@ -1,7 +1,7 @@
 Welcome to the HPC wiki!
 
 <p align="center">
-<img src="http://cs.kennesaw.edu/images/home_page_images/cognitive-computing-1056x653.jpg" width="500">
+<img src="http://cs.kennesaw.edu/images/home_page_images/cognitive-computing-1056x653.jpg" width="600">
 </p>
 
 This tutorial will be useful for graduates, postgraduates, and research students who either have an interest in this subject or have this subject as a part of their curriculum. The reader can be a beginner or an advanced learner.
