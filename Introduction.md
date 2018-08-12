@@ -1,3 +1,5 @@
+[Previous Page](https://github.com/telecomp/HPC/wiki)
+
 # **Terminology**
 
 * **Computing:** Computing is any activity that uses computers. It includes developing hardware and software, and using computers to manage and process information, communicate and entertain. Computing is a critically important, integral component of modern industrial technology. Major computing disciplines include computer engineering, software engineering, computer science, information systems, and information technology.
@@ -43,25 +45,11 @@ Multiprocessing is the use of two or more central processing units (CPUs) within
 # **Algorithms**
 An algorithm is a sequence of steps that take inputs from the user and after some computation, produces an output. Depending on the architecture of computers, we have two types of algorithms:
 
-1. **Sequential Algorithm:** An algorithm in which some consecutive steps of instructions are executed in a chronological order to solve a problem.
+## 1. Sequential Algorithm
+An algorithm in which some consecutive steps of instructions are executed in a chronological order to solve a problem.
 
-2. **Parallel Algorithm:** The problem is divided into sub-problems and are executed in parallel to get individual outputs. Later on, these individual outputs are combined together to get the final desired output.
-
-**Note:** It is not easy to divide a large problem into sub-problems. Sub-problems may have data dependency among them. Therefore, the processors have to communicate with each other to solve the problem.
-
-## Parallel Algortithms
-A parallel algorithm is an algorithm that can execute several instructions simultaneously on different processing devices and then combine all the individual outputs to produce the final result. Parallel algorithms are highly useful in processing huge volumes of data in quick time.
-
-### Model of Parallel Algorithms
-The model of a parallel algorithm is developed by considering a strategy for dividing the data and processing method 
-and applying a suitable strategy to reduce interactions. Here are two famous model:
-
-1. **Data Parallel:** In data parallel model, tasks are assigned to processes and each task performs similar types of operations on different data. Data parallelism is a consequence of single operation that is being applied on multiple data items.
-
-2. **Process Parallel:** In process parallel model, tasks assigned to processes and each task performs different types of operations on same data. process parallelism is a consequence of multiple operations that is being applied on single data item.
-
-# Serial Computing
-Traditionally, software has been written for serial computation:
+### Serial Computing and Serial Processing
+In the simplest sense, in _Serial Computing_ software has been written for serial computation and and _Serial Processing_ is the processing of one event in a moment.
 * A problem is broken into a discrete series of instructions
 * Instructions are executed sequentially one after another
 * Only one instruction may execute at any moment in time
@@ -71,8 +59,21 @@ Traditionally, software has been written for serial computation:
 <img src="https://computing.llnl.gov/tutorials/parallel_comp/images/serialProblem.gif" width="500">
 </p>
 
-# Parallel Computing
-In the simplest sense, parallel computing is the simultaneous use of multiple compute resources to solve a computational problem and Parallel Processing is the processing of two or more events at the same time. It is a challenging task for the professionals to create concurrent applications and get the most out of computer hardware:
+## 2. Parallel Algorithm
+The problem is divided into sub-problems and are executed in parallel to get individual outputs. Later on, these individual outputs are combined together to get the final desired output. A parallel algorithm is an algorithm that can execute several instructions simultaneously on different processing devices and then combine all the individual outputs to produce the final result. Parallel algorithms are highly useful in processing huge volumes of data in quick time.
+
+**Note:** It is not easy to divide a large problem into sub-problems. Sub-problems may have data dependency among them. Therefore, the processors have to communicate with each other to solve the problem.
+
+#### Model of Parallel Algorithms
+The model of a parallel algorithm is developed by considering a strategy for dividing the data and processing method 
+and applying a suitable strategy to reduce interactions. Here are two famous model:
+
+1. **Data Parallel:** In data parallel model, tasks are assigned to processes and each task performs similar types of operations on different data. Data parallelism is a consequence of single operation that is being applied on multiple data items.
+
+2. **Process Parallel:** In process parallel model, tasks assigned to processes and each task performs different types of operations on same data. process parallelism is a consequence of multiple operations that is being applied on single data item.
+
+### Parallel Computing and Parallel Processing
+In the simplest sense, _Parallel Computing_ is the simultaneous use of multiple compute resources to solve a computational problem and _Parallel Processing_ is the processing of two or more events at the same time. It is a challenging task for the professionals to create concurrent applications and get the most out of computer hardware.
 * A problem is broken into discrete parts that can be solved concurrently
 * Each part is further broken down to a series of instructions
 * An overall control/coordination mechanism is employed
@@ -82,14 +83,14 @@ In the simplest sense, parallel computing is the simultaneous use of multiple co
 <img src="https://computing.llnl.gov/tutorials/parallel_comp/images/parallelProblem.gif" width="500">
 </p>
 
-### Why Use Parallel Computing?
+**Why Use Parallel Computing?**
 * Save time and/or money
 * Solve larger/more complex problem
 * Provide concurrency
 * Take advantage of non-local resources
 * Make better use of underlying parallel hardwares
 
-### Who is Using Parallel Computing?
+**Who is Using Parallel Computing?**
 * Science and Engineering
 * Industrial and Commercial
 *  Global Applications
@@ -99,25 +100,26 @@ In the simplest sense, parallel computing is the simultaneous use of multiple co
 </p>
 
 # **Processors**
-In computing, a processor or processing unit is an electronic circuit which performs operations on some external data source, usually memory or some other data stream. The term is frequently used to refer to the central processor (central processing unit) in a system, but typical computer systems (especially **SoCs**) combine a number of specialised "processors". There are several different processors. We use two Kind of processors many more:
+In computing, a processor or processing unit is an electronic circuit which performs operations on some external data source, usually memory or some other data stream. The term is frequently used to refer to the central processor (central processing unit) in a system, but typical computer systems (especially SoCs) combine a number of specialised "processors". There are several different processors. We use two Kind of processors many more:
 
-1. **CPU:** A central processing unit (CPU) is the electronic circuitry within a computer that carries out the instructions of a computer program by performing the basic arithmetic, logical, control and input/output (I/O) operations specified by the instructions. The computer industry has used the term "central processing unit" at least since the early 1960s.[1] Traditionally, the term "CPU" refers to a processor, more specifically to its processing unit and control unit (CU), distinguishing these core elements of a computer from external components such as main memory and I/O circuitry.
+* **CPU:** A central processing unit (CPU) is the electronic circuitry within a computer that carries out the instructions of a computer program by performing the basic arithmetic, logical, control and input/output (I/O) operations specified by the instructions. The computer industry has used the term "central processing unit" at least since the early 1960s.[1] Traditionally, the term "CPU" refers to a processor, more specifically to its processing unit and control unit (CU), distinguishing these core elements of a computer from external components such as main memory and I/O circuitry.
 
-2. **GPU:** A graphics processing unit (GPU) is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device. GPUs are used in embedded systems, mobile phones, personal computers, workstations, and game consoles. Modern GPUs are very efficient at manipulating computer graphics and image processing, and their highly parallel structure makes them more efficient than general-purpose CPUs for algorithms where the processing of large blocks of data is done in parallel. In a personal computer, a GPU can be present on a video card, or it can be embedded on the motherboard.
+* **GPU:** A graphics processing unit (GPU) is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device. GPUs are used in embedded systems, mobile phones, personal computers, workstations, and game consoles. Modern GPUs are very efficient at manipulating computer graphics and image processing, and their highly parallel structure makes them more efficient than general-purpose CPUs for algorithms where the processing of large blocks of data is done in parallel. In a personal computer, a GPU can be present on a video card, or it can be embedded on the motherboard.
 
-We have the following two kinds of processors:
+### Single/Multi Core Processors
+In order to number of cores in a processors we have the following two kinds of processors:
 
-1. **Single-core processors:**
+* **Single-core processors:**
 Single-core processors are capable of executing one thread at any given time. These processors use context switching to store all the necessary information for a thread at a specific time and then restoring the information later. The context switching mechanism helps us make progress on a number of threads within a given second and it looks as if the system is working on multiple things.
 
 **Note:** Single-core processors come with many advantages. These processors require less power and there is no complex communication protocol between multiple cores. On the other hand, the speed of single-core processors is limited and it is not suitable for larger applications.
 
-2. **Multi-core processors:**
+* **Multi-core processors:**
 Multi-core processors have multiple independent processing units also called cores.
 
 **Note:** One advantage over here is that the execution in multi-core processors are faster than that of single-core processors. It is suitable for larger applications. On the other hand, complex communication protocol between multiple cores is an issue. Multiple cores require more power than single-core processors.
 
-## **Fetch-Decode-Execute Cycle**
+### Fetch-Decode-Execute Cycle
 The cores of processors follow a cycle for executing. This cycle is called the Fetch-Decode-Execute cycle. It involves the following steps:
 
 * **Fetch:**
@@ -128,3 +130,5 @@ Recently fetched instructions would be converted to a series of signals that wil
 
 * **Execute:**
 It is the final step in which the fetched and the decoded instructions would be executed. The result of execution will be stored in a register.
+
+[Next Page](https://github.com/telecomp/HPC/wiki/Architecture)
