@@ -66,4 +66,4 @@ To solve this problem, the following constraints have been enforced on PRAM mode
 * **Concurrent Read Exclusive Write (CREW):** Here all the processors are allowed to read from the same memory location at the same time, but are not allowed to write to the same memory location at the same time.
 * **Concurrent Read Concurrent Write (CRCW):** All the processors are allowed to read from or write to the same memory location at the same time.
 
-[Next Page](https://github.com/telecomp/HPC/wiki/Architecture)
+[Next Page](https://github.com/telecomp/HPC/wiki/Configuration)
