@@ -1,6 +1,5 @@
-In this section, we will understand the concept of concurrency.
+[Previous Page](https://github.com/telecomp/HPC/wiki/Configuration)
 
-# Concurrency
 In simple words, concurrency is the occurrence of two or more events at the same time. Concurrency is a natural phenomenon because many events occur simultaneously at any given time.
 
 In terms of programming, concurrency is when two tasks overlap in execution. With concurrent programming, the performance of our applications and software systems can be improved because we can concurrently deal with the requests rather than waiting for a previous one to be completed.
@@ -21,3 +20,5 @@ In this concurrency, there is no use of explicit atomic operations. It uses the 
 
 * **High-Level Concurrency:**
 In this concurrency, neither explicit atomic operations nor explicit locks are used. Python has concurrent.futures module to support such kind of concurrency.
+
+[Next Page](https://github.com/telecomp/HPC/wiki/Parallelism)
