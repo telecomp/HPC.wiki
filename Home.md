@@ -9,14 +9,11 @@ This tutorial will be useful for graduates, postgraduates, and research students
 It is better that the reader have basic knowledge about system hardware, operating system and Python programming language.
 
 Headlines:
-* Introduction
-* Architecture
-* Complexity
-* Configuration
-* Concurrency
-* Parallelism
-* Concurrency vs. Parallelism
-* Python for HPC
-* Threading
-* Multiprocessing
+* [Introduction](https://github.com/telecomp/HPC/wiki/Introduction "Introduction")
+* [Architecture](https://github.com/telecomp/HPC/wiki/Architecture "Architecture")
+* [Configuration](https://github.com/telecomp/HPC/wiki/Configuration "Configuration")
+* [Concurrency and Parallelism](https://github.com/telecomp/HPC/wiki/Concurrency-and-Parallelism "Concurrency and Parallelism")
+* [Complexity](https://github.com/telecomp/HPC/wiki/Complexity "Complexity")
+* [Threading](https://github.com/telecomp/HPC/wiki/Threading)
+* [Multiprocessing](https://github.com/telecomp/HPC/wiki/Multiprocessing "Multiprocessing")
 
