@@ -1,4 +1,4 @@
-[Previous Page](https://github.com/telecomp/HPC/wiki/Configuration)
+[Previous Page](https://github.com/telecomp/HPC/wiki/Configuration "Configuration")
 
 # **Concurrency**
 In simple words, concurrency is the occurrence of two or more events at the same time. Concurrency is a natural phenomenon because many events occur simultaneously at any given time.
@@ -74,4 +74,4 @@ The Message Passing Interface Standard (MPI) is a message passing library standa
 
 * **Availability:** A variety of implementations are available, both vendor and public domain.
 
-[Next Page](https://github.com/telecomp/HPC/wiki/Complexity)
+[Next Page](https://github.com/telecomp/HPC/wiki/Complexity "Complexity")
