@@ -1,4 +1,4 @@
-[Previous Page](https://github.com/telecomp/HPC/wiki/Introduction)
+[Previous Page](https://github.com/telecomp/HPC/wiki/Introduction "Introduction")
 
 To design an algorithm properly, we must have a clear idea of the basic model of computation in a parallel computer. Both sequential and parallel computers operate on a set (stream) of instructions called algorithms. These set of instructions (algorithm) instruct the computer about what it has to do in each step. According to **Flynn's taxonomy** the instruction stream and data stream, computers can be classified into four categories:
 
@@ -66,4 +66,4 @@ To solve this problem, the following constraints have been enforced on PRAM mode
 * **Concurrent Read Exclusive Write (CREW):** Here all the processors are allowed to read from the same memory location at the same time, but are not allowed to write to the same memory location at the same time.
 * **Concurrent Read Concurrent Write (CRCW):** All the processors are allowed to read from or write to the same memory location at the same time.
 
-[Next Page](https://github.com/telecomp/HPC/wiki/Configuration)
+[Next Page](https://github.com/telecomp/HPC/wiki/Configuration "Configuration")
