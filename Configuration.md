@@ -1,4 +1,4 @@
-[Previous Page](https://github.com/telecomp/HPC/wiki/Architecture)
+[Previous Page](https://github.com/telecomp/HPC/wiki/Architecture "Architecture")
 
 New computational based technologies such as **Deep Learning** algorithms are very computationally intensive, so you will need a fast CPU with many cores, right? Or is it maybe wasteful to buy a fast CPU? One of the worst things you can do when building a deep learning system is to waste money on hardware that is unnecessary. Here is a step by step guide to help you find the hardware you will need for a cheap **high performance system** with **minimum bottlenecks**.
 
@@ -141,4 +141,4 @@ The network bandwidth of network cards (affordable cards are at about 4GB/s) doe
 <img src="https://sc02.alicdn.com/kf/HTB1b1ZBfHsTMeJjy1zeq6AOCVXat/HWIC-1FE-High-Speed-Wan-Interface-Fast.jpg_350x350.jpg" width="500">
 </p>
 
-[Next Page](https://github.com/telecomp/HPC/wiki/Concurrency)
+[Next Page](https://github.com/telecomp/HPC/wiki/Concurrency-and-Parallelism "Concurrency and Parallelism")
