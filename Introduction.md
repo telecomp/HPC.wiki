@@ -1,4 +1,4 @@
-[Previous Page](https://github.com/telecomp/HPC/wiki)
+[Previous Page](https://github.com/telecomp/HPC/wiki "Home Page")
 
 # **Terminology**
 
@@ -131,4 +131,4 @@ Recently fetched instructions would be converted to a series of signals that wil
 * **Execute:**
 It is the final step in which the fetched and the decoded instructions would be executed. The result of execution will be stored in a register.
 
-[Next Page](https://github.com/telecomp/HPC/wiki/Architecture)
+[Next Page](https://github.com/telecomp/HPC/wiki/Architecture "Architecture")
