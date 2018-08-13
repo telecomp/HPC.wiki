@@ -42,4 +42,4 @@ Python is one of the most popular programming languages. Followings are some rea
 Python comes with a limitation for concurrent applications. This limitation is called GIL (Global Interpreter Lock) is present within Python. GIL never allows us to utilize multiple cores of CPU and hence we can say that there are no true threads in Python. We can understand the concept of GIL as follows:
 GIL is one of the most controversial topics in the Python world. In CPython, GIL is the mutex (the mutual exclusion lock) which makes things thread safe. In other words, we can say that GIL prevents multiple threads from executing Python code in parallel. The lock can be held by only one thread at a time and if we want to execute a thread then it must acquire the lock first. However, there are some libraries and implementations in Python such as `Numpy`, `Jpython` and `IronPytbhon`. These libraries work without any interaction with GIL.
 
-[Next Page](https://github.com/telecomp/HPC/wiki/Threading "Threading")
+[Next Page](https://github.com/telecomp/HPC/wiki/Thread "Thread")
