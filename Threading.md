@@ -48,7 +48,7 @@ The Kernel maintains context information for the process as a whole and for indi
 * Kernel threads are generally slower to create and manage than the user threads.
 * Transfer of control from one thread to another within the same process requires a mode switch to the Kernel.
 
-## Relation between process & thread
+## Thread vs. Process
 In multithreading, process and thread are two very closely related terms having the same goal to make computer able to do more than one thing at a time. A process can contain one or more threads but on the contrary, thread cannot contain a process. However, they both remain the two basic units of execution. A program, executing a series of instructions, initiates process and thread both. The following table shows the comparison between process and thread:
 
 |   | Process | Thread |
