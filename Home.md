@@ -17,3 +17,12 @@ Headlines:
 * [Threading](https://github.com/telecomp/HPC/wiki/Threading "Threading")
 * [Multiprocessing](https://github.com/telecomp/HPC/wiki/Multiprocessing "Multiprocessing")
 
+-----------------------------------------------------------------------------------------------------------------------
+
+**Author:**  
+Farrokh Karimi
+
+**Contact:**  
+Blog: [www.telecomp.blog.ir](https://telecomp.blog.ir/)  
+Insta: [www.instagram.com/farrokhkarimi](https://www.instagram.com/farrokhkarimi/)  
+eMail: [farrokh [dot] karimi [at] sharif [dot] edu](farrokh.karimi@sharif.edu)   
