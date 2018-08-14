@@ -1,4 +1,4 @@
-[Home Page](https://github.com/telecomp/HPC/ "Home Page")  
+[Home Page](https://github.com/telecomp/HPC/wiki "Home Page")  
 [Previous Page](https://github.com/telecomp/HPC/wiki/Complexity "Complexity")
 
 # **Thread**
