@@ -1,5 +1,7 @@
+[Home Page](https://github.com/telecomp/HPC "Home Page")  
 [Previous Page](https://github.com/telecomp/HPC/wiki/Architecture "Architecture")
 
+# Configuration
 New computational based technologies such as **Deep Learning** algorithms are very computationally intensive, so you will need a fast CPU with many cores, right? Or is it maybe wasteful to buy a fast CPU? One of the worst things you can do when building a deep learning system is to waste money on hardware that is unnecessary. Here is a step by step guide to help you find the hardware you will need for a cheap **high performance system** with **minimum bottlenecks**.
 
 # **Motherboard**
