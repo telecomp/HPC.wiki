@@ -14,7 +14,6 @@ Headlines:
 * [Configuration](https://github.com/telecomp/HPC/wiki/Configuration "Configuration")
 * [Concurrency and Parallelism](https://github.com/telecomp/HPC/wiki/Concurrency-and-Parallelism "Concurrency and Parallelism")
 * [Complexity](https://github.com/telecomp/HPC/wiki/Complexity "Complexity")
-* [Thread](https://github.com/telecomp/HPC/wiki/Thread "Thread")
 * [Threading](https://github.com/telecomp/HPC/wiki/Threading "Threading")
 * [Multiprocessing](https://github.com/telecomp/HPC/wiki/Multiprocessing "Multiprocessing")
 
