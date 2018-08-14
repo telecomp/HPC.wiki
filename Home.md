@@ -1,3 +1,5 @@
+[Main Page](https://github.com/telecomp/HPC "Main Page")  
+
 Welcome to the HPC wiki!
 
 <p align="center">
