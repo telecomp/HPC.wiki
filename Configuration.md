@@ -1,17 +1,17 @@
 [Home Page](https://github.com/telecomp/HPC "Home Page")  
 [Previous Page](https://github.com/telecomp/HPC/wiki/Architecture "Architecture")
 
-# Configuration
+# **Configuration**
 New computational based technologies such as **Deep Learning** algorithms are very computationally intensive, so you will need a fast CPU with many cores, right? Or is it maybe wasteful to buy a fast CPU? One of the worst things you can do when building a deep learning system is to waste money on hardware that is unnecessary. Here is a step by step guide to help you find the hardware you will need for a cheap **high performance system** with **minimum bottlenecks**.
 
-# **Motherboard**
+## **Motherboard**
 Your motherboard should have enough PCIe ports to support the number of GPUs you want to run (usually limited to four GPUs, even if you have more PCIe slots); remember that most GPUs have a width of two PCIe slots, so you will need 7 slots to run 4 GPUs for example. PCIe 2.0 is okay for a single GPU, but PCIe 3.0 is quite cost efficient with respect to cost-performance even for a single GPU; for multiple GPUs always buy PCIe 3.0 boards which will be a boon when you do multi-GPU computing as the PCIe connection will be the bottleneck here. The motherboard choice is straightforward. Just pick a motherboard that supports the hardware components that you want.
 
 <p align="center">
 <img src="https://cdn.mos.cms.futurecdn.net/8qadeuZSPdv7Jcc5CgcegH-970-80.jpg" width="500">
 </p>
 
-# **GPU (Graphical Processing Unit)**
+## **GPU (Graphical Processing Unit)**
 The GPU is just the heart of deep learning applications. With no GPU this might look like months of waiting for an experiment to finish, or running an experiment for a day or more only to see that the chosen parameters were off. With a good, solid GPU, one can quickly iterate over deep learning networks, and run experiments in days instead of months, hours instead of days, minutes instead of hours. So making the right choice when it comes to buying a GPU is critical. So how do you select the GPU which is right for you? Here is a guide to advice you that which choice is right for you.
 
 <p align="center">
@@ -44,7 +44,7 @@ Photo reference : <a href="https://blog.inten.to/hardware-for-deep-learning-part
 * **Cost efficient and cheap:**  GTX 1060 (6GB), GTX 1070 (6GB)
 * **Cheaper one:** GTX 1060 (3GB), GTX 1050 Ti (4GB)
 
-# **CPU (Central Processing Unit)**
+## **CPU (Central Processing Unit)**
 To be able to make a wise choice for the CPU we first need to understand the CPU and how it relates to deep learning. What does the CPU do for deep learning? The CPU does little computation when you run your deep nets on a GPU, but your CPU does still work on these things:
 * Writing and reading variables in your code
 * Executing instructions such as function calls
@@ -71,7 +71,7 @@ When people think about fast CPUs they usually first think about the clock rate.
 
 **Note:** You can see [this Wikipedia page](https://en.wikipedia.org/wiki/List_of_Intel_microprocessors) for more information.
 
-# **RAM (Random Access Memory)**
+## **RAM (Random Access Memory)**
 The CPU also performs other operations, like copying data into mini-batches, and preparing data to be copied to the GPU, but these operations depend on the memory clock rate and not the CPU core clock rate. So now we look at the memory.
 
 <p align="center">
@@ -93,7 +93,7 @@ You should have at least the same RAM size as your GPU has. You could work with 
 
 Psychology tells us that concentration is a resource that is depleted over time. RAM is one of the few hardware pieces that allows you to conserve your concentration resource for more difficult programming problems. Rather than spending lots of time on circumnavigating RAM bottlenecks, you can invest your concentration on more pressing matters if you have more RAM.  With a lot of RAM you can avoid those bottlenecks, save time and increase productivity on more pressing problems. Especially in Kaggle competitions I found additional RAM very useful for feature engineering. So if you have the money and do a lot of pre-processing then additional RAM might be a good choice.
 
-# **HDD (Hard Disk Drive) / SSD (Solid State Drive)**
+## **HDD (Hard Disk Drive) / SSD (Solid State Drive)**
 A hard drive can be a significant bottleneck in some cases for deep learning. If your data set is large you will typically have some of it on your SSD/hard drive, some of it in your RAM, and two mini-batches in your GPU RAM. To feed the GPU constantly, we need to provide new mini-batches with the same rate as the GPU can go through each of them.
 
 </p>
@@ -107,7 +107,7 @@ A hard drive can be a significant bottleneck in some cases for deep learning. If
 
 Many people buy a SSD for comfort: Programs start and respond more quickly, and pre-processing with large files is quite a bit faster, but for deep learning it is only required if your input dimensions are high and you cannot compress your data sufficiently.
 
-# **PSU (Power Supply Unit)**
+## **PSU (Power Supply Unit)**
 Generally, you want a PSU that is sufficient to accommodate all your future GPUs. GPUs typically get more energy efficient over time; so while other components will need to be replaced, a PSU should last a long while so a good PSU is a good investment.
 
 <p align="center">
@@ -122,21 +122,21 @@ Another important thing is to buy a PSU with high power efficiency rating – es
 
 **Note:** You can use manufacturer web-application's calculator such as [Cooler Master](http://www.coolermaster.com/power-supply-calculator/) and [this](http://powersupplycalculator.net/) and [this](https://outervision.com/power-supply-calculator) to calculate your required PSU's watt.
 
-# **Case**
+## **Case**
 When you select a case, you should make sure that it supports full length GPUs that sit on top of your motherboard. Most cases support full length GPUs, but you should be suspicious if you buy a small case. Check its dimensions and specifications; you can also try a google image search of that model and see if you find pictures with GPUs in them.
 
 <p align="center">
 <img src="https://ae01.alicdn.com/kf/HTB1Li_1cZic_eJjSZFnxh4VwVXaW/New-Gaming-Computer-ATX-PC-Case-Full-Tower-USB-3-0-with-4-RGB-120mm-Cooling.jpeg_640x640.jpeg" width="500">
 </p>
 
-# **Cooling**
+## **Cooling**
 Cooling is important and it can be a significant bottleneck which reduces performance more than poor hardware choices do. You should be fine with a standard heat sink for your CPU, but what for your GPU you will need to make special considerations.
 
 <p align="center">
 <img src="https://www.ple.com.au//imagelibrary/inventoryitemimages/94206-625853-full.jpg" width="500">
 </p>
 
-# **Network**
+## **Network**
 The network bandwidth of network cards (affordable cards are at about 4GB/s) does not come even close to the speed of PCIe 3.0 bandwidth (15.75 GB/s). So GPU-to-GPU communication within a computer will be fast, but it will be slow between computers. This is the reason why many big companies like Google and Microsoft are using CPU rather than GPU clusters to train their big neural networks.
 
 <p align="center">
