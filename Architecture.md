@@ -1,7 +1,7 @@
 [Home Page](https://github.com/telecomp/HPC "Home Page")  
 [Previous Page](https://github.com/telecomp/HPC/wiki/Introduction "Introduction")
 
-# Architecture
+# **Architecture**
 
 To design an algorithm properly, we must have a clear idea of the basic model of computation in a parallel computer. Both sequential and parallel computers operate on a set (stream) of instructions called algorithms. These set of instructions (algorithm) instruct the computer about what it has to do in each step. According to **Flynn's taxonomy** the instruction stream and data stream, computers can be classified into four categories:
 
