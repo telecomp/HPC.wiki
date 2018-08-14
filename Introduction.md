@@ -1,3 +1,4 @@
+[Home Page](https://github.com/telecomp/HPC)  
 [Previous Page](https://github.com/telecomp/HPC/wiki "Home Page")
 
 # **Terminology**
@@ -45,11 +46,8 @@ Multiprocessing is the use of two or more central processing units (CPUs) within
 # **Algorithms**
 An algorithm is a sequence of steps that take inputs from the user and after some computation, produces an output. Depending on the architecture of computers, we have two types of algorithms:
 
-## 1. Sequential Algorithm
-An algorithm in which some consecutive steps of instructions are executed in a chronological order to solve a problem.
-
-### Serial Computing and Serial Processing
-In the simplest sense, in _Serial Computing_ software has been written for serial computation and and _Serial Processing_ is the processing of one event in a moment.
+## 1. Sequential Algorithm for Serial Computing
+Sequential algorithm is an algorithm in which some consecutive steps of instructions are executed in a chronological order to solve a problem. So in the simplest sense, in **Serial Computing** software has been written for serial computation and and **Serial Processing** is the processing of one event in a moment.
 * A problem is broken into a discrete series of instructions
 * Instructions are executed sequentially one after another
 * Only one instruction may execute at any moment in time
@@ -59,21 +57,12 @@ In the simplest sense, in _Serial Computing_ software has been written for seria
 <img src="https://computing.llnl.gov/tutorials/parallel_comp/images/serialProblem.gif" width="500">
 </p>
 
-## 2. Parallel Algorithm
-The problem is divided into sub-problems and are executed in parallel to get individual outputs. Later on, these individual outputs are combined together to get the final desired output. A parallel algorithm is an algorithm that can execute several instructions simultaneously on different processing devices and then combine all the individual outputs to produce the final result. Parallel algorithms are highly useful in processing huge volumes of data in quick time.
+## 2. Parallel Algorithm for Parallel Computing
+In parallel algorithms the problem is divided into sub-problems and are executed in parallel to get individual outputs. Later on, these individual outputs are combined together to get the final desired output. A parallel algorithm is an algorithm that can execute several instructions simultaneously on different processing devices and then combine all the individual outputs to produce the final result. Parallel algorithms are highly useful in processing huge volumes of data in quick time.
 
 **Note:** It is not easy to divide a large problem into sub-problems. Sub-problems may have data dependency among them. Therefore, the processors have to communicate with each other to solve the problem.
 
-#### Model of Parallel Algorithms
-The model of a parallel algorithm is developed by considering a strategy for dividing the data and processing method 
-and applying a suitable strategy to reduce interactions. Here are two famous model:
-
-1. **Data Parallel:** In data parallel model, tasks are assigned to processes and each task performs similar types of operations on different data. Data parallelism is a consequence of single operation that is being applied on multiple data items.
-
-2. **Process Parallel:** In process parallel model, tasks assigned to processes and each task performs different types of operations on same data. process parallelism is a consequence of multiple operations that is being applied on single data item.
-
-### Parallel Computing and Parallel Processing
-In the simplest sense, _Parallel Computing_ is the simultaneous use of multiple compute resources to solve a computational problem and _Parallel Processing_ is the processing of two or more events at the same time. It is a challenging task for the professionals to create concurrent applications and get the most out of computer hardware.
+In the simplest sense, **Parallel Computing** is the simultaneous use of multiple compute resources to solve a computational problem and **Parallel Processing** is the processing of two or more events at the same time. It is a challenging task for the professionals to create concurrent applications and get the most out of computer hardware.
 * A problem is broken into discrete parts that can be solved concurrently
 * Each part is further broken down to a series of instructions
 * An overall control/coordination mechanism is employed
@@ -82,6 +71,14 @@ In the simplest sense, _Parallel Computing_ is the simultaneous use of multiple 
 <p align="center">
 <img src="https://computing.llnl.gov/tutorials/parallel_comp/images/parallelProblem.gif" width="500">
 </p>
+
+#### Model of Parallel Algorithms
+The model of a parallel algorithm is developed by considering a strategy for dividing the data and processing method 
+and applying a suitable strategy to reduce interactions. Here are two famous model:
+
+1. **Data Parallel:** In data parallel model, tasks are assigned to processes and each task performs similar types of operations on different data. Data parallelism is a consequence of single operation that is being applied on multiple data items.
+
+2. **Process Parallel:** In process parallel model, tasks assigned to processes and each task performs different types of operations on same data. process parallelism is a consequence of multiple operations that is being applied on single data item.
 
 **Why Use Parallel Computing?**
 * Save time and/or money
@@ -106,7 +103,6 @@ In computing, a processor or processing unit is an electronic circuit which perf
 
 * **GPU:** A graphics processing unit (GPU) is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device. GPUs are used in embedded systems, mobile phones, personal computers, workstations, and game consoles. Modern GPUs are very efficient at manipulating computer graphics and image processing, and their highly parallel structure makes them more efficient than general-purpose CPUs for algorithms where the processing of large blocks of data is done in parallel. In a personal computer, a GPU can be present on a video card, or it can be embedded on the motherboard.
 
-### Single/Multi Core Processors
 In order to number of cores in a processors we have the following two kinds of processors:
 
 * **Single-core processors:**
