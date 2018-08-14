@@ -85,7 +85,7 @@ CPU-RAM and other interactions with the RAM are quite complicated. The CPU memor
 
 **Note:** The DMA bandwidth relates to the regular bandwidth, but the details are unnecessary and I will just refer you to [this Wikipedia page](https://en.wikipedia.org/wiki/DDR3_SDRAM), in which you can look up the DMA bandwidth for RAM modules (peak transfer limit). But lets have a look at how DMA works.
 
-#### What is Direct Access Memory (DMA)?
+#### What is Direct Memory Access (DMA)?
 The CPU with its RAM can only communicate with a GPU through DMA. In the first step, a specific DMA transfer buffer is reserved in both CPU RAM and GPU RAM; in the second step the CPU writes the requested data into the CPU-side DMA buffer; in the third step the reserved buffer is transferred to your GPU RAM without any help of the CPU. Your PCIe bandwidth is 8GB/s (PCIe 2.0) or 15.75GB/s (PCIe 3.0), so you should get a RAM with a good peak transfer limit as determined from above, right? Not necessarily. Software plays a big role here. If you do some transfers in a clever way, you will get away with cheaper slower memory. Here is how.
 
 #### How about RAM size?
