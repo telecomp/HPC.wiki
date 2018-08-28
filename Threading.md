@@ -34,13 +34,43 @@ In addition, the threading module has the `Thread` class that implements threadi
 * `setName()`: The setName() method sets the name of a thread.
 
 ### Create Thread
-To implement a new thread using the threading module, you have to do the following:
+To create a new thread you can use the threading module.
+
+**Example:**
+```python
+#!/usr/bin/python3
+
+import threading
+import time
+import random
+def Thread_execution(i):
+   sleepTime = random.randint(1,4)
+   print("Execution of Thread {} started   ({} second)".format(i, sleepTime))
+   time.sleep(sleepTime)
+   print("Execution of Thread {} finished".format(i))
+for i in range(4):
+   thread = threading.Thread(target=Thread_execution, args=(i,))
+   thread.start()
+```
+**Output:**
+```
+Execution of Thread 0 started   (1 second)
+Execution of Thread 1 started   (3 second)
+Execution of Thread 2 started   (1 second)
+Execution of Thread 3 started   (2 second)
+Execution of Thread 0 finished
+Execution of Thread 2 finished
+Execution of Thread 3 finished
+Execution of Thread 1 finished
+```
+
+And to implement a new thread using the threading module, you have to do the following:
 * Define a new subclass of the Thread class.
 * Override the `__init__(self [,args])` method to add additional arguments.
 * Then, override the `run(self [,args])` method to implement what the thread should do when started.
 Once you have created the new `Thread` subclass, you can create an instance of it and then start a new thread by invoking the `start()`, which in turn calls the `run()` method.
 
-**Eample 1:**
+**Example:**
 ```python
 #!/usr/bin/python3
 
@@ -79,7 +109,6 @@ thread1.join()
 thread2.join()
 print ("Exiting Main Thread")
 ```
-
 **Output:**
 ```
 Starting Thread-1
@@ -97,35 +126,6 @@ Thread-2: Sun Aug 12 22:48:19 2018
 Thread-2: Sun Aug 12 22:48:21 2018
 Exiting Thread-2
 Exiting Main Thread
-```
-
-**Example 2:**
-```python
-#!/usr/bin/python3
-
-import threading
-import time
-import random
-def Thread_execution(i):
-   print("Execution of Thread {} started".format(i))
-   sleepTime = random.randint(1,4)
-   time.sleep(sleepTime)
-   print("Execution of Thread {} finished".format(i))
-for i in range(4):
-   thread = threading.Thread(target=Thread_execution, args=(i,))
-   thread.start()
-```
-
-**Output:**
-```
-Execution of Thread 0 started
-Execution of Thread 1 started
-Execution of Thread 2 started
-Execution of Thread 3 started
-Execution of Thread 1 finished
-Execution of Thread 2 finished
-Execution of Thread 0 finished
-Execution of Thread 3 finished
 ```
 
 ### Daemon threads
